@@ -9,5 +9,5 @@ TLDR
 6. wait for CI to build the docker images, verify that "build_and_publish (none) (pull_request)" was succesful
 7. Clone https://github.com/pvarki/terraform-miniwerk-deployment and fire up a test instance, make sure to override `DOCKER_REPO_TAG` to be the name of the branch you're releasing and `DOCKER_TAG_EXTRA` to be "-PRNUMBER-merge" (for example "-110-merge"). Or have someone from the devops team do it for you.
 8. Do your acceptance testing procedure
-9. Merge, wait for CI to build the docker images
+9. Merge, wait for CI to build the docker images (If they do not run, trigger manually from https://github.com/pvarki/docker-rasenmaeher-integration/actions/workflows/build.yml )
 10. Update `DOCKER_REPO_TAG` in https://github.com/pvarki/terraform-miniwerk-deployment to be the new release tag.
